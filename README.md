@@ -13,7 +13,7 @@ Below, we are going to share the best types of [**sex toys**](https://www.adultv
 In case you are a novice at this, it is better to choose something simple, inconspicuous and user-friendly. Here are some beginner's tips on toys to use:
 
 - **Bullet Vibrator**  
-  Compact, quiet and highly efficient. This one is good for external pleasure and is easy to handle and store in the drawer.
+  Compact, quiet and highly efficient. This one is good for [**external**](https://www.twilightcreationsinc.com/profile/mysextoy/profile) pleasure and is easy to handle and store in the drawer.
 
 - **Vibrating Penis Ring**  
   Useful for those who have a penis; it increases erection and prolongs pleasure. Some of them have vibrations which give additional clitoral pleasure while doing penetration.
